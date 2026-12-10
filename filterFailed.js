@@ -1,4 +1,4 @@
-function filterFailed(data, passScore = 60) {
+export function filterFailed(data, passScore = 60) {
     if (!Array.isArray(data)) {
         return [];
     }
